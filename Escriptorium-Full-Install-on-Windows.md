@@ -117,7 +117,7 @@ PW: admin
 
 ***
 
-### Run eScriptorium after installation 
+### Step 4: Run eScriptorium after installation 
 
 Open Ubuntu 24 shell:
 
@@ -126,6 +126,16 @@ Open Ubuntu 24 shell:
 `cd app` <br/>
 `sudo service postgresql start` <br/>
 `sudo service redis-server start` <br/>
-`DJANGO_SETTINGS_MODULE=escriptorium.local_settings celery -A escriptorium worker -l INFO & python manage.py runserver --settings escriptorium.local_settings`
+`DJANGO_SETTINGS_MODULE=escriptorium.local_settings celery -A escriptorium worker -l INFO & python manage.py runserver --settings escriptorium.local_settings` <br/>
+
+**Alternative:**
+
+* Download the sh file from the repe --> https://github.com/DHGraz/HTRtoTEI/blob/main/Full%20Installation%20Escriptorium/start.sh
+* Copy the file in your Ubuntu User directory
+* In the Ubuntu Terminal: 
+`chmod u+x ./start.sh` _to give  permissions_ <br/>
+`sed -i 's/\r$//' start.sh`			_if /r errors _ <br/>
+
+Now you can start escriptorium by typing in `./start.sh` in the terminal. 
 
 
