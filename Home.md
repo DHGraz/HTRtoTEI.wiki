@@ -1,1 +1,1 @@
-* Escriptorium Full Install 
+* [eScriptorium Full Install](https://github.com/DHGraz/HTRtoTEI/wiki/Escriptorium-Full-Install)
