@@ -1,1 +1,1 @@
-Welcome to the HTRtoTEI wiki!
+* Escriptorium Full Install 
