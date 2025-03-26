@@ -29,7 +29,7 @@ In terminal: `wsl --install Ubuntu-24.04` <br/>
 
 ***
 
-###Step 2: Set up necessities in Ubuntu
+### Step 2: Set up necessities in Ubuntu
 
 * Open Ubuntu 24.04 in terminal // Open the terminal if you set Ubuntu as default 
 
