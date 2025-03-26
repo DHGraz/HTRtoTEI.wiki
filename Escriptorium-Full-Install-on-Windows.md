@@ -1,4 +1,4 @@
-## Prerequisites:
+## Prerequisites
 
 ###  WSL on Windows 
 
@@ -7,6 +7,13 @@
 Check version: 	         `wsl -v` <br/>
 Update version: 	`wsl -–set-default-version 2` <br/>
 
-Optional:
+### Git
 
-Get the Windows Terminal from the Windows Store if not yet installed
+### Optional: Windows Terminal
+
+Get the Windows Terminal from the Windows Store if not yet installed. 
+
+## Full Install Process
+
+### Step 1: Get Ubuntu 24.04
+
