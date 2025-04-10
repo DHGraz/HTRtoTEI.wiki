@@ -56,7 +56,7 @@ Choose a password (can be an easy one - attention in Ubuntu password insertion i
 - Apply and restart 
 
 - check if you are in the docker user group
-1.Run Computer Management as an administrator.
-2.Navigate to Local Users and Groups > Groups > docker-users.
-3.Right-click to add the user to the group.
-4.Sign out and sign back in for the changes to take effect.
+1. Run Computer Management as an administrator.
+2. Navigate to Local Users and Groups > Groups > docker-users.
+3. Right-click to add the user to the group.
+4. Sign out and sign back in for the changes to take effect.
