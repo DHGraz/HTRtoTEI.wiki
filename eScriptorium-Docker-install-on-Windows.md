@@ -71,7 +71,7 @@ Choose a password (can be an easy one - attention in Ubuntu password insertion i
 4. docker compose pull
 5. docker compose up -d  
 
-You should be able to reach the server now via localhost:8080 in your browser; if not, see ....
+You should be able to reach the server now via localhost:8080 in your browser; if not, see [here](https://github.com/DHGraz/HTRtoTEI/wiki/eScriptorium-Docker-install-on-Windows#nginx-bugfix-for-docker-desktop-windows).
 
 the credentials for escriptiorium are
 User: Admin
