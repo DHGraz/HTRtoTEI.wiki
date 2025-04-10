@@ -86,7 +86,11 @@ click on stopp button
 
 
 ## Nginx Bugfix for Docker Desktop windows: 
+1. STEP:
+- Get the [new] conf.d folder here 
+- While escriptorium is running/paused > Open Docker Desktop > Navigate to Nginx container > Select files > In the "etc Folder" navigate to nginx folder > right click on conf.d folder and delete > Right click on nginx folder > click on import > select downloaded conf.d folder .. this folder should now hold a nginx.conf file 
 
-coming soon 
-
-
+2. STEP: 
+Change the docker-compose yaml file with this one -->
+ 
+Try Docker compose restart; 
