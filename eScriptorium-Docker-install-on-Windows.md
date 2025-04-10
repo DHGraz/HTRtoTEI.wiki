@@ -60,3 +60,33 @@ Choose a password (can be an easy one - attention in Ubuntu password insertion i
 2. Navigate to Local Users and Groups > Groups > docker-users.
 3. Right-click to add the user to the group.
 4. Sign out and sign back in for the changes to take effect.
+
+***
+
+## Get eScriptorium
+
+1. In Ubuntu Terminal type git clone https://gitlab.com/scripta/escriptorium.git
+2. type `cd escriptorium && cp variables.env_example variables.env`
+3. Start docker desktop, if it is down 
+4. docker compose pull
+5. docker compose up -d  
+
+You should be able to reach the server now via localhost:8080 in your browser; if not, see ....
+
+the credentials for escriptiorium are
+User: Admin
+Password: Admin
+
+Stopp escriptorium: 
+Open Docker Desktop 
+Navigate to containers
+Select all containers
+click on stopp button 
+
+
+
+## Nginx Bugfix for Docker Desktop windows: 
+
+coming soon 
+
+
