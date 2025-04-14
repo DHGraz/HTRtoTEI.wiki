@@ -20,22 +20,33 @@ Open "Terminal" App
 
 Type "wsl" in the terminal - if not already on your PC, you will get a prompt, that by pressing any key, wsl will be downloaded
 
-After installation, type wsl --set-default-version 2
-wsl --update
+After installation, type `wsl --set-default-version 2`
+and then `wsl --update`
 
 Check if wsl is installed: 
 
-type: wsl --version
-(You should get a list, with version information)
+type: `wsl --version`
+
+You should get a list, with version information, e.g. <br/>
+
+`WSL-Version: 2.4.13.0` <br/>
+`Kernelversion: 5.15.167.4-1` <br/>
+`WSLg-Version: 1.0.65` <br/>
+`MSRDC-Version: 1.2.5716` <br/>
+`Direct3D-Version: 1.611.1-81528511` <br/>
+`DXCore-Version: 10.0.26100.1-240331-1435.ge-release` <br/>
+`Windows-Version: 10.0.22631.5189` <br/>
 
 ***
 
 ### **3 Get GIT/Ubuntu**
 
-in the Terminal type: wsl --install
-(the latest version of Ubuntu is getting installed)
-Choose a username:
-Choose a password (can be an easy one - attention in Ubuntu password insertion is not shown (no dots, no signs, no nothing - just type ypur pwd and press enter) 
+in the Terminal type:
+
+`wsl --install`  --> the latest version of Ubuntu is getting installed
+
+`Choose a username:` <br/>
+`Choose a password` (can be an easy one - attention in Ubuntu password insertion is not shown --- no dots, no signs, no nothing - just type your pwd and press enter) 
 
 
 ### Optional: use Ubuntu as default terminal
