@@ -84,8 +84,8 @@ in the Terminal type:
 
 You should be able to reach the server now via localhost:8080 in your browser; if not, see [here](https://github.com/DHGraz/HTRtoTEI/wiki/eScriptorium-Docker-install-on-Windows#nginx-bugfix-for-docker-desktop-windows).
 
-the credentials for escriptiorium are
-User: Admin
+the credentials for escriptiorium are <br/>
+User: Admin <br/>
 Password: Admin
 
 Stopp escriptorium: 
