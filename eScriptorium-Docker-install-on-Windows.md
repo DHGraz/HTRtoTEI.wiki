@@ -104,4 +104,4 @@ click on stopp button
 2. STEP: 
 Change the docker-compose yaml file with this one [here](https://github.com/DHGraz/HTRtoTEI/tree/main/Bugfix-Dockerinstall)
  
-Try Docker compose restart; 
+Try `docker compose restart`; 
