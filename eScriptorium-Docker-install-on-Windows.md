@@ -76,11 +76,11 @@ in the Terminal type:
 
 ## Get eScriptorium
 
-1. In Ubuntu Terminal type git clone https://gitlab.com/scripta/escriptorium.git
+1. In Ubuntu Terminal type `git clone https://gitlab.com/scripta/escriptorium.git`
 2. type `cd escriptorium && cp variables.env_example variables.env`
 3. Start docker desktop, if it is down 
-4. docker compose pull
-5. docker compose up -d  
+4. type `docker compose pull`
+5. type `docker compose up -d`  
 
 You should be able to reach the server now via localhost:8080 in your browser; if not, see [here](https://github.com/DHGraz/HTRtoTEI/wiki/eScriptorium-Docker-install-on-Windows#nginx-bugfix-for-docker-desktop-windows).
 
