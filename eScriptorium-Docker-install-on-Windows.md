@@ -5,6 +5,10 @@
 3. GIT/Ubuntu
 4. Docker Desktop
 
+## System Requirements:
+
+* 16 GB RAM
+* at least 8 cores CPU 
 ***
 
 ## How to install Prerequisites: 
